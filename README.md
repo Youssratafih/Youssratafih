@@ -1,6 +1,6 @@
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=venom&color=0:0f2027,50%:203a43,100%:2c5364&height=260&section=header&text=YOUSSRA%20%E2%80%A2%20AI%20LAB&fontSize=58&fontColor=00F5D4&animation=twinkling&fontAlignY=40&desc=I%20don%E2%80%99t%20write%20about%20AI.%20I%20ship%20it.&descSize=20&descAlignY=62" width="100%" alt="Youssra AI Lab"/>
+<img src="https://capsule-render.vercel.app/api?type=venom&color=0:0f2027,50%:203a43,100%:2c5364&height=260&section=header&text=YOUSSRA%20%E2%80%A2%20Tafih&fontSize=58&fontColor=00F5D4&animation=twinkling&fontAlignY=40&desc=I%20don%E2%80%99t%20write%20about%20AI.%20I%20ship%20it.&descSize=20&descAlignY=62" width="100%" alt="Youssra AI Lab"/>
 
 <a href="https://portfolio-youssra.vercel.app">
   <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=21&pause=1100&color=00F5D4&center=true&vCenter=true&width=760&lines=%24+booting+lab...+OK;What+happens+when+a+hospital+has+no+internet%3F;How+do+you+trust+an+LLM+agent+in+production%3F;Can+a+model+find+a+ship+it+has+never+seen%3F;Let%27s+build+AI+that+actually+works." alt="typing"/>
