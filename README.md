@@ -1,204 +1,205 @@
 <div align="center">
 
-<img width="100%" src="https://capsule-render.vercel.app/api?type=rect&color=0:091426,100:163d59&height=230&section=header&text=YOUSSRATAFIH&fontSize=52&fontColor=ffffff&fontAlignY=40&desc=INTELLIGENCE%20IS%20ONLY%20THE%20BEGINNING&descAlignY=66&descSize=16" alt="Youssratafih — Intelligence is only the beginning" />
+<img width="100%" src="https://capsule-render.vercel.app/api?type=venom&height=300&color=0:050510,30:101044,65:32105B,100:00D9FF&text=YOUSSRA%20TAFIH&fontColor=FFFFFF&fontSize=65&fontAlignY=45&animation=twinkling&stroke=00E5FF&strokeWidth=1"/>
 
-<br>
+<img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=700&size=17&duration=2000&pause=700&color=00E5FF&center=true&vCenter=true&width=750&lines=%3E+AI+ENGINEER; %3E+MACHINE+LEARNING+ARCHITECT; %3E+GENERATIVE+AI+EXPLORER; %3E+BUILDING+INTELLIGENT+SYSTEMS; %3E+WELCOME+TO+MY+DIGITAL+UNIVERSE"/>
 
-**I explore what happens when intelligent systems meet real-world complexity.**
+<br/>
 
-`ARTIFICIAL INTELLIGENCE` &nbsp; / &nbsp; `HUMAN PROBLEMS` &nbsp; / &nbsp; `NEW POSSIBILITIES`
+`[ SYSTEM ONLINE ]` &nbsp; ` [ AI ENGINEERING ]` &nbsp; `[ MOROCCO // 2026 ]`
 
-<br>
+<br/>
 
-[![Explore projects](https://img.shields.io/badge/EXPLORE-PROJECTS-173e59?style=for-the-badge)](#the-project-atlas)
-[![My perspective](https://img.shields.io/badge/DISCOVER-MY_PERSPECTIVE-294f65?style=for-the-badge)](#the-human-question)
-[![GitHub](https://img.shields.io/badge/CONNECT-ON_GITHUB-091426?style=for-the-badge&logo=github&logoColor=white)](https://github.com/Youssratafih)
+<a href="https://github.com/Youssratafih">
+<img src="https://komarev.com/ghpvc/?username=Youssratafih&style=flat-square&color=00E5FF&label=VISITORS"/>
+</a>
 
 </div>
 
-<br>
-
-## &nbsp; THE HUMAN QUESTION
-
-> **What if we stopped asking only what AI can do,**
-> **and started asking what it can help us understand?**
-
-A signal is not just data. It can be an intention, a warning, a pattern or the beginning of a better decision.
-
-My GitHub is a space for exploring these intersections: from brain signals and adaptive behavior to agriculture, healthcare and industrial investigation. Different domains, one curiosity: **how do we make complex information more meaningful?**
-
-<br>
-
-```text
-                       THE EXPLORATION LOOP
-
-       OBSERVE  ──────►  CONNECT  ──────►  REASON
-          ▲                                   │
-          │                                   ▼
-       REFINE  ◄──────  UNDERSTAND  ◄────  EXPLORE
-```
-
-<br>
-
-## &nbsp; THE PROJECT ATLAS
-
-Four perspectives. Four different environments. One shared interest in intelligent systems that can help us navigate complexity.
-
-<br>
-
-<table>
-<tr>
-<td width="50%" valign="top">
-
-#### `01 / CLIMATE + INTELLIGENCE`
-
-### AgriCopilot
-**A different way to think about farming decisions.**
-
-An exploration of a multi-agent system that brings together visual information, environmental data and retrieved knowledge to support climate-resilient agriculture.
-
-`MULTI-AGENT AI` `COMPUTER VISION` `RAG`
-
-[Discover AgriCopilot →](https://github.com/Youssratafih/climate-resilient-farming-copilot)
-
-</td>
-<td width="50%" valign="top">
-
-#### `02 / EVIDENCE + REASONING`
-
-### Industrial Incident Investigator
-**From scattered evidence to a clearer picture.**
-
-An AI project centered on industrial incident investigation, root-cause analysis and maintenance decision support.
-
-`EVIDENCE` `ROOT-CAUSE ANALYSIS` `DECISION SUPPORT`
-
-[Explore the investigation →](https://github.com/Youssratafih/industrial-incident-investigator)
-
-</td>
-</tr>
-<tr>
-<td width="50%" valign="top">
-
-#### `03 / HEALTH + DATA`
-
-### Healthcare AI Diagnostic System
-**Exploring patterns that matter.**
-
-A healthcare AI project investigating diabetes prediction and brain tumor detection. Research and learning tools should support—not replace—clinical expertise.
-
-`PREDICTION` `HEALTHCARE AI` `MEDICAL DATA`
-
-[Explore the project →](https://github.com/Youssratafih/healthcare-ai-diagnostic-system)
-
-</td>
-<td width="50%" valign="top">
-
-#### `04 / BRAIN + BEHAVIOR`
-
-### Bio-Inspired BCI & RL Agent
-**From neural signals to adaptive behavior.**
-
-A forked collaborative project exploring motor-imagery decoding and reinforcement learning through a brain-inspired simulation framework.
-
-`BCI` `REINFORCEMENT LEARNING` `NEUROSCIENCE`
-
-[Enter the experiment →](https://github.com/Youssratafih/bio-inspired-bci-rl-agent)
-
-</td>
-</tr>
-</table>
-
-<br>
-
-## &nbsp; INSIDE THE LAB
-
-<table>
-<tr>
-<td width="33%" valign="top">
-
-### SIGNAL
-What can we observe?
-
-Brain activity, environmental conditions, medical data and evidence all begin as signals waiting to be understood.
-
-</td>
-<td width="33%" valign="top">
-
-### SYSTEM
-How do we connect it?
-
-Machine learning, intelligent agents and adaptive models offer different ways to explore relationships in complex information.
-
-</td>
-<td width="33%" valign="top">
-
-### MEANING
-Why does it matter?
-
-The most interesting outcome is not simply a model. It is a better question, a clearer insight or a more informed decision.
-
-</td>
-</tr>
-</table>
-
-<br>
-
-## &nbsp; BEYOND THE REPOSITORIES
-
-<details>
-<summary><b>What I like exploring</b></summary>
-<br>
-
-- Multi-agent systems and intelligent workflows
-- Brain-computer interfaces and bio-inspired learning
-- AI applications in healthcare and agriculture
-- Evidence-based analysis and decision support
-- The intersection of technical depth and human relevance
-
-</details>
-
-<details>
-<summary><b>How I think about building</b></summary>
-<br>
-
-**Start with the problem.** A compelling technology becomes meaningful when it addresses a real question.
-
-**Connect disciplines.** Ideas become more interesting when methods and perspectives meet.
-
-**Stay curious.** A project is not only an answer; it is also an invitation to ask a better question.
-
-</details>
-
-<details>
-<summary><b>Where to start</b></summary>
-<br>
-
-Interested in **AI agents**? Start with [AgriCopilot](https://github.com/Youssratafih/climate-resilient-farming-copilot).
-
-Curious about **neuroscience and adaptive learning**? Explore the [BCI & RL project](https://github.com/Youssratafih/bio-inspired-bci-rl-agent).
-
-Thinking about **evidence and industrial systems**? Visit the [Incident Investigator](https://github.com/Youssratafih/industrial-incident-investigator).
-
-</details>
-
-<br>
+---
 
 <div align="center">
 
+### ◤ 01 — DIGITAL IDENTITY ◢
+
+# NOT JUST CODE. INTELLIGENCE.
+
+</div>
+
+```python
+class YoussraTafih:
+
+    identity = {
+        "role": "AI Engineer",
+        "location": "Morocco 🇲🇦",
+        "mindset": "Think. Engineer. Innovate.",
+    }
+
+    expertise = [
+        "Machine Learning",
+        "Deep Learning",
+        "Generative AI",
+        "LLM Engineering",
+        "RAG & AI Agents",
+        "Computer Vision",
+    ]
+
+    current_mission = "Building the next generation of intelligent systems."
+
+    def say_hello(self):
+        return "Let's engineer the future."
+```
+
+I build intelligent systems at the intersection of **Artificial Intelligence, research, and software engineering**.
+
+My passion is turning complex AI concepts into practical, scalable, and meaningful solutions.
+
 ---
 
-### The future is not just something we predict.
-### It is something we explore, question and build.
+<div align="center">
 
-<br>
+### ◤ 02 — TECHNOLOGY MATRIX ◢
 
-**Thanks for stepping into my lab.**
+# THE ARSENAL
 
-[VIEW ALL REPOSITORIES ↗](https://github.com/Youssratafih?tab=repositories)
+`TOOLS // FRAMEWORKS // INTELLIGENCE`
 
-<br>
+</div>
 
-<img width="100%" src="https://capsule-render.vercel.app/api?type=rect&color=0:163d59,100:091426&height=35&section=footer" alt="" />
+| DOMAIN | TECHNOLOGIES |
+|:---|:---|
+| `01 / AI CORE` | Python · PyTorch · TensorFlow · Scikit-learn |
+| `02 / GEN AI` | LLMs · RAG · LangChain · LangGraph · Transformers |
+| `03 / VISION` | OpenCV · CNN · Computer Vision · Multimodal AI |
+| `04 / BACKEND` | FastAPI · REST APIs · PostgreSQL |
+| `05 / DATA` | Pandas · NumPy · Spark · Kafka · SQL |
+| `06 / MLOPS` | Docker · MLflow · Airflow · Git · CI/CD |
+
+<div align="center">
+
+<img src="https://skillicons.dev/icons?i=python,pytorch,tensorflow,fastapi,docker,postgres,git,linux,opencv,azure&theme=dark"/>
+
+</div>
+
+---
+
+<div align="center">
+
+### ◤ 03 — EXPERIMENTAL LAB ◢
+
+# SELECTED INTELLIGENCE
+
+`PROJECTS // RESEARCH // ENGINEERING`
+
+</div>
+
+<table>
+<tr>
+<td width="50%" valign="top">
+
+<img width="100%" src="https://placehold.co/600x260/080D20/00E5FF?text=LOGAI+%2F+NETWORK+INTELLIGENCE"/>
+
+### 01. LOGAI
+
+**Multimodal Network Diagnostics**
+
+Intelligent optical network log analysis and fault diagnosis using retrieval-augmented generation.
+
+`PYTHON` `RAG` `LLMs`
+
+</td>
+<td width="50%" valign="top">
+
+<img width="100%" src="https://placehold.co/600x260/100824/C084FC?text=ALMO3ALIM+%2F+EDUCATION+AI"/>
+
+### 02. ALMO3ALIM AI
+
+**Intelligent Education System**
+
+A generative AI assistant for Moroccan students with educational knowledge retrieval and personalized learning.
+
+`GEN AI` `RAG` `NLP`
+
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
+
+<img width="100%" src="https://placehold.co/600x260/071B29/00E5FF?text=MEDGEMMA+%2F+MULTIMODAL+AI"/>
+
+### 03. MEDGEMMA SENTINEL
+
+**Multimodal Edge Intelligence**
+
+Exploring intelligent healthcare assistance with multimodal AI.
+
+`MEDGEMMA` `MULTIMODAL AI`
+
+</td>
+<td width="50%" valign="top">
+
+<img width="100%" src="https://placehold.co/600x260/170B2C/C084FC?text=MLOPS+%2F+INTELLIGENT+PIPELINES"/>
+
+### 04. DIABETES MLOPS
+
+**End-to-End ML Engineering**
+
+Machine learning development, experiment tracking, API deployment, and workflow automation.
+
+`MLFLOW` `FASTAPI` `DOCKER`
+
+</td>
+</tr>
+</table>
+
+---
+
+<div align="center">
+
+### ◤ 04 — SYSTEM ANALYTICS ◢
+
+# GITHUB NEURAL ACTIVITY
+
+<img width="49%" src="https://github-readme-stats.vercel.app/api?username=Youssratafih&show_icons=true&hide_border=true&bg_color=080510&title_color=00E5FF&icon_color=C084FC&text_color=FFFFFF"/>
+
+<img width="49%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Youssratafih&layout=compact&hide_border=true&bg_color=080510&title_color=00E5FF&text_color=FFFFFF"/>
+
+<br/>
+
+<img width="85%" src="https://streak-stats.demolab.com?user=Youssratafih&theme=transparent&hide_border=true&background=080510&ring=00E5FF&fire=C084FC&currStreakLabel=00E5FF&sideLabels=FFFFFF&dates=777777"/>
+
+</div>
+
+---
+
+<div align="center">
+
+### ◤ 05 — CONTRIBUTION NETWORK ◢
+
+<img width="100%" src="https://github-readme-activity-graph.vercel.app/graph?username=Youssratafih&bg_color=080510&color=00E5FF&line=8B5CF6&point=FFFFFF&area=true&hide_border=true&custom_title=NEURAL%20CONTRIBUTION%20NETWORK"/>
+
+<img width="100%" src="https://raw.githubusercontent.com/Youssratafih/Youssratafih/output/github-contribution-grid-snake-dark.svg"/>
+
+</div>
+
+---
+
+<div align="center">
+
+### ◤ 06 — CONNECTION ESTABLISHED ◢
+
+# LET'S CREATE WHAT'S NEXT.
+
+`OPEN TO AI ENGINEERING · RESEARCH · INNOVATION`
+
+<a href="https://github.com/Youssratafih">
+<img src="https://img.shields.io/badge/EXPLORE%20MY%20UNIVERSE-00E5FF?style=for-the-badge&logo=github&logoColor=080510"/>
+</a>
+
+<br/><br/>
+
+<sub>END OF TRANSMISSION // KEEP BUILDING THE FUTURE.</sub>
+
+<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:00E5FF,50:32105B,100:050510&height=120&section=footer"/>
 
 </div>
